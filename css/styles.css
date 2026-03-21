@@ -30,7 +30,7 @@ h6 {
   color: #2e2f42;
 }
 
-.header-logo {
+.logotype {
   font-family: "Raleway", sans-serif;
   font-weight: 700;
   font-size: 18px;
@@ -71,6 +71,7 @@ h6 {
   font-weight: 700;
   font-size: 56px;
   line-height: 1.07;
+  letter-spacing: 0.02em;
   text-align: center;
   color: #fff;
 }
@@ -93,6 +94,7 @@ h6 {
 .features-item-title {
   font-weight: 500;
   font-size: 20px;
+  letter-spacing: 0.02em;
   line-height: 1.2;
   color: #2e2f42;
 }
@@ -117,6 +119,7 @@ h6 {
   font-weight: 500;
   font-size: 20px;
   line-height: 1.2;
+  letter-spacing: 0.02em;
   text-align: center;
   color: #2e2f42;
 }
@@ -137,20 +140,13 @@ h6 {
   font-weight: 500;
   font-size: 20px;
   line-height: 1.2;
+  letter-spacing: 0.02em;
   color: #2e2f42;
 }
 
 .footer {
   background-color: #2e2f42;
   color: #f4f4fd;
-}
-
-.footer-logo {
-  font-weight: 700;
-  font-size: 18px;
-  line-height: 1.167;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
 }
 
 .footer-logo-span {
